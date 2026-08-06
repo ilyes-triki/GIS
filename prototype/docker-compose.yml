@@ -1,0 +1,47 @@
+# PostGIS + Grafana for the GIS admin prototype
+# PostGIS = spatial DB | Grafana = optional ops dashboards
+
+services:
+  postgis:
+    image: postgis/postgis:16-3.4
+    container_name: gis-demo-postgis
+    restart: unless-stopped
+    ports:
+      # Host 5432 → container 5432 (connect from Windows / Next.js)
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: gis
+      POSTGRES_PASSWORD: gisdemo
+      POSTGRES_DB: survey_gis
+    volumes:
+      # Persist DB files between container restarts
+      - postgis_data:/var/lib/postgresql/data
+      # Auto-run SQL on first boot only (empty data volume)
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U gis -d survey_gis"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  grafana:
+    image: grafana/grafana:11.5.2
+    container_name: gis-demo-grafana
+    restart: unless-stopped
+    ports:
+      # Avoid 3000 (Next.js) and common busy ports on this machine
+      - "3003:3000"
+    environment:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: admin
+      GF_USERS_ALLOW_SIGN_UP: "false"
+      GF_INSTALL_PLUGINS: ""
+    volumes:
+      - grafana_data:/var/lib/grafana
+    depends_on:
+      postgis:
+        condition: service_healthy
+
+volumes:
+  postgis_data:
+  grafana_data:

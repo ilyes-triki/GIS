@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #eef1ec;
+  --panel: #f7f8f5;
+  --panel-2: #e8ebe4;
+  --ink: #1c2420;
+  --muted: #5c675f;
+  --border: #c9d0c6;
+  --teal: #1f5f5b;
+  --teal-dark: #174a47;
+  --teal-soft: #d5e6e3;
+  --accent: #8a4b12;
+  --ok: #2f6f4e;
+}
+
+body {
+  color: var(--ink);
+  background: var(--bg);
+  font-family: var(--font-sans), "Segoe UI", sans-serif;
+}
+
+code,
+.tabular-nums {
+  font-family: var(--font-mono), ui-monospace, monospace;
+}
+
+/* Leaflet default icon path fix is handled in MapView via CircleMarker / GeoJSON */
+.leaflet-container {
+  font: inherit;
+  background: #dfe6df;
+}

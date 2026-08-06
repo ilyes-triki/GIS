@@ -1,0 +1,143 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [10.72, 34.72],
+            [10.78, 34.72],
+            [10.78, 34.76],
+            [10.72, 34.76],
+            [10.72, 34.72]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "site-alpha",
+        "name": "Alpha Coastal Strip",
+        "kind": "footprint",
+        "captureDate": "2026-07-28",
+        "resolutionCm": 2.5,
+        "laserLayer": "lidar-dsm-v2",
+        "status": "ready",
+        "operator": "N. Ben Ali",
+        "siteGroup": "Coastal East"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [10.79, 34.7],
+            [10.85, 34.7],
+            [10.85, 34.74],
+            [10.79, 34.74],
+            [10.79, 34.7]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "site-bravo",
+        "name": "Bravo Port Sector",
+        "kind": "footprint",
+        "captureDate": "2026-07-30",
+        "resolutionCm": 3.0,
+        "laserLayer": "lidar-intensity-v1",
+        "status": "review",
+        "operator": "S. Khelifi",
+        "siteGroup": "Port Zone"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [10.74, 34.66],
+            [10.8, 34.66],
+            [10.8, 34.69],
+            [10.74, 34.69],
+            [10.74, 34.66]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "site-charlie",
+        "name": "Charlie Inland Grid",
+        "kind": "footprint",
+        "captureDate": "2026-08-01",
+        "resolutionCm": 2.0,
+        "laserLayer": "lidar-dsm-v2",
+        "status": "processing",
+        "operator": "N. Ben Ali",
+        "siteGroup": "Inland West"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [10.745, 34.74] },
+      "properties": {
+        "id": "scan-a1",
+        "name": "Scan A1",
+        "kind": "scan_point",
+        "captureDate": "2026-07-28",
+        "resolutionCm": 2.5,
+        "laserLayer": "lidar-dsm-v2",
+        "status": "ready",
+        "operator": "N. Ben Ali",
+        "siteGroup": "Coastal East"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [10.765, 34.735] },
+      "properties": {
+        "id": "scan-a2",
+        "name": "Scan A2",
+        "kind": "scan_point",
+        "captureDate": "2026-07-28",
+        "resolutionCm": 2.5,
+        "laserLayer": "lidar-dsm-v2",
+        "status": "ready",
+        "operator": "N. Ben Ali",
+        "siteGroup": "Coastal East"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [10.82, 34.72] },
+      "properties": {
+        "id": "scan-b1",
+        "name": "Scan B1",
+        "kind": "scan_point",
+        "captureDate": "2026-07-30",
+        "resolutionCm": 3.0,
+        "laserLayer": "lidar-intensity-v1",
+        "status": "issue",
+        "operator": "S. Khelifi",
+        "siteGroup": "Port Zone"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [10.77, 34.675] },
+      "properties": {
+        "id": "scan-c1",
+        "name": "Scan C1",
+        "kind": "scan_point",
+        "captureDate": "2026-08-01",
+        "resolutionCm": 2.0,
+        "laserLayer": "lidar-dsm-v2",
+        "status": "processing",
+        "operator": "N. Ben Ali",
+        "siteGroup": "Inland West"
+      }
+    }
+  ]
+}
